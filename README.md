@@ -1757,9 +1757,9 @@ footer {
 ```
 
 ## OUTPUT
-![alt text](image-1.png)
-![alt text](image-3.png)
-![alt text](image.png)
+<img width="1268" height="612" alt="image" src="https://github.com/user-attachments/assets/f7b11c55-163f-4414-babe-cda59bdf821c" />
+<img width="1274" height="724" alt="image" src="https://github.com/user-attachments/assets/3ab71220-1411-472d-90ee-0f3886bd7600" />
+
 
 ## RESULT
 The program for creating commercial website using CSS Flexbox is executed successfully.
